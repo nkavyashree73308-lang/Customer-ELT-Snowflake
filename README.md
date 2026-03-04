@@ -9,11 +9,17 @@ CSV File → Snowflake Stage → RAW Table → CLEAN Table → Reporting Views
 
 ## Files in This Repository
 ### File	Description
+
 Customer.sql -> Main SQL script containing warehouse creation, database/schema setup, stage creation, raw table loading, transformation logic, reporting views, and task automation.
+
 Customer_Validation_rawrows_10...csv  -> 	Sample validation output showing raw table data after ingestion.
+
 Customer_clean_Qualitycheck.csv	-> Data quality validation results for the cleaned dataset.
+
 Customer_validate_view (churn ...).csv	-> Output validation for reporting views such as churn analysis.
+
 DQ_report_validation.png ->	Screenshot showing the data quality validation results executed in Snowflake.
+
 
 ## Key Pipeline Steps
 
